@@ -1,0 +1,104 @@
+.titulo{
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  border-bottom: solid 3px #943156;
+  height: 10vh;
+  position: sticky;
+  top: 0;
+
+  background-color: white;
+  z-index: 10;
+}
+
+.leyenda{
+  display: flex;
+  justify-content: center;
+  height: 5vh;
+  background-color: #5B2971;
+  color: white;
+}
+
+body{
+  margin: 0px;
+}
+
+
+.principal{
+  
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card{
+  box-shadow: 2px 2px 5px grey;
+  border-radius: 20px;
+  padding: 20px;
+  background-color: #943156; 
+}
+
+.boton{
+  align-items: center;
+}
+
+.botons{
+  height: 5vh;
+}
+
+
+.card1{
+  box-shadow: 2px 2px 5px grey;
+  border-radius: 20px;
+  padding: 20px;
+  
+}
+
+
+.stars{
+  font-size: 24PX;
+}
+
+.galeria{
+  display: flex;
+  justify-content: center;
+  min-height: 80vh;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 1%;
+  align-items: center;
+
+}
+
+
+.activo{
+  cursor: pointer;
+  color: gold;
+}
+
+.inactive:hover{
+  color: goldenrod;
+}
+
+.imagenes{
+  width: 400px;
+  height: 350px;
+  transition: 0.3s;
+  border-radius: 2%;
+}
+
+.imagenes:hover{
+  transform: scale(1.1);
+}
+
+@media only screen and(max-width: 600px) {
+  .imagenes{
+  width: 200px;
+  height: 150px;
+  transition: 1s;
+  border-radius: 2%;
+}
+}
+
+
+
