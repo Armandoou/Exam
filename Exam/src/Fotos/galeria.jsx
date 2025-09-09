@@ -36,10 +36,11 @@ function Galeria() {
                     </div>
                 
                 ))}
-                <Por/>
+    
             </div>
         </>
     )
 }
+
 
 export default Galeria
